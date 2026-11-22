@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGradVarun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#2e1065" />
+      <stop offset="100%" stop-color="#0b0920" />
+    </linearGradient>
+    <linearGradient id="accentVarun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bgGradVarun)" />
+  <circle cx="100" cy="100" r="92" fill="none" stroke="url(#accentVarun)" stroke-width="2" opacity="0.4" />
+  <circle cx="100" cy="78" r="34" fill="url(#accentVarun)" opacity="0.9" />
+  <path d="M42 165 C48 126, 152 126, 158 165 Z" fill="url(#accentVarun)" opacity="0.85" />
+  <text x="100" y="86" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">V</text>
+</svg>

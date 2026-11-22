@@ -3,48 +3,60 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Varxo Solution — Technology &amp; AI Solutions</title>
-<meta name="description" content="Varxo Solution builds websites, mobile applications, AI-powered systems and custom software solutions. We turn ambitious ideas into impactful digital products." />
+<title>Varxo Solutions — Custom Software, Web Apps &amp; AI Solutions</title>
+<meta name="description" content="Varxo Solutions builds tailored digital products, high-performance web applications, mobile apps, and intelligent AI systems for modern businesses." />
 <link rel="canonical" href="https://varxosolution.netlify.app/" />
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
+<meta property="og:site_name" content="Varxo Solutions" />
 <meta property="og:url" content="https://varxosolution.netlify.app/" />
-<meta property="og:title" content="Varxo Solution — Technology &amp; AI Solutions" />
-<meta property="og:description" content="Varxo Solution builds websites, mobile applications, AI-powered systems and custom software solutions. We turn ambitious ideas into impactful digital products." />
+<meta property="og:title" content="Varxo Solutions — Custom Software, Web Apps &amp; AI Solutions" />
+<meta property="og:description" content="Varxo Solutions builds tailored digital products, high-performance web applications, mobile apps, and intelligent AI systems for modern businesses." />
+<meta property="og:image" content="https://varxosolution.netlify.app/assets/social-preview.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:url" content="https://varxosolution.netlify.app/" />
-<meta name="twitter:title" content="Varxo Solution — Technology &amp; AI Solutions" />
-<meta name="twitter:description" content="Varxo Solution builds websites, mobile applications, AI-powered systems and custom software solutions. We turn ambitious ideas into impactful digital products." />
+<meta name="twitter:title" content="Varxo Solutions — Custom Software, Web Apps &amp; AI Solutions" />
+<meta name="twitter:description" content="Varxo Solutions builds tailored digital products, high-performance web applications, mobile apps, and intelligent AI systems for modern businesses." />
+<meta name="twitter:image" content="https://varxosolution.netlify.app/assets/social-preview.png" />
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/jpeg" href="assets/logo-icon.jpg" />
 <link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/showcase.css" />
 </head>
-<body>
+<body id="top" class="is-homepage">
 
 <!-- ============================================================
      NAVIGATION
      ============================================================ -->
 <header id="navbar" role="banner">
   <nav class="container nav-inner" aria-label="Main navigation">
-    <a href="#hero" class="nav-logo" id="navLogo" aria-label="Varxo Solution — Home">
-      VARXO <span>SOLUTION</span>
+    <a href="index.html" class="nav-logo" id="navLogo" aria-label="Varxo Solutions — Home">
+      <img src="assets/logo-icon.jpg" alt="Varxo Solutions Logo" class="nav-logo-icon">
+      VARXO <span>SOLUTIONS</span>
     </a>
 
     <ul class="nav-links" role="list" id="navLinks">
-      <li><a href="#services"     class="nav-link">Services</a></li>
-      <li><a href="#work"         class="nav-link">Our Work</a></li>
-      <li><a href="#technologies" class="nav-link">Technologies</a></li>
-      <li><a href="#about"        class="nav-link">About</a></li>
-      <li><a href="#contact"      class="nav-link">Contact</a></li>
+      <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="team.html" class="nav-link">Team</a></li>
+      <li><a href="faqs.html" class="nav-link">FAQs</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
     </ul>
 
     <div class="nav-cta" id="navCta">
-      <a href="#contact" class="btn-nav">
-        Let's Talk
+      <a href="contact.html" class="btn-nav">
+        Start a Project
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-left:4px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
     </div>
@@ -58,19 +70,21 @@
 <!-- Mobile Menu -->
 <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
   <ul class="mobile-menu-links" role="list">
-    <li><a href="#services"     class="mobile-menu-link">Services</a></li>
-    <li><a href="#work"         class="mobile-menu-link">Our Work</a></li>
-    <li><a href="#technologies" class="mobile-menu-link">Technologies</a></li>
-    <li><a href="#about"        class="mobile-menu-link">About</a></li>
-    <li><a href="#contact"      class="mobile-menu-link">Contact</a></li>
+    <li><a href="index.html" class="mobile-menu-link active" aria-current="page">Home</a></li>
+    <li><a href="services.html" class="mobile-menu-link">Services</a></li>
+    <li><a href="projects.html" class="mobile-menu-link">Projects</a></li>
+    <li><a href="about.html" class="mobile-menu-link">About</a></li>
+    <li><a href="team.html" class="mobile-menu-link">Team</a></li>
+    <li><a href="faqs.html" class="mobile-menu-link">FAQs</a></li>
+    <li><a href="contact.html" class="mobile-menu-link">Contact</a></li>
   </ul>
   <div class="mobile-menu-footer">
-    <a href="#contact" class="btn btn-primary">Let's Talk →</a>
+    <a href="contact.html" class="btn btn-primary">Start a Project &rarr;</a>
   </div>
 </div>
 
 <!-- ============================================================
-     HERO
+     1. HERO SECTION
      ============================================================ -->
 <section id="hero" aria-label="Hero">
   <div class="hero-video-wrap" aria-hidden="true">
@@ -90,24 +104,24 @@
   <div class="hero-content">
     <div class="hero-badge" id="heroBadge">
       <span class="hero-badge-dot" aria-hidden="true"></span>
-      Technology &amp; AI Solutions
+      Technology &amp; AI Studio
     </div>
 
-    <h1 class="hero-headline" aria-label="We Build What's Next.">
-      <span class="hero-line-wrap"><span class="hero-line" id="heroLine1">We Build</span></span>
-      <span class="hero-line-wrap"><span class="hero-line" id="heroLine2">What's Next.</span></span>
+    <h1 class="hero-headline" aria-label="Custom Software, Web Apps &amp; AI Solutions Built for Your Business.">
+      <span class="hero-line-wrap"><span class="hero-line" id="heroLine1">Custom Software, Web Apps</span></span>
+      <span class="hero-line-wrap"><span class="hero-line" id="heroLine2">&amp; AI Solutions.</span></span>
     </h1>
 
     <p class="hero-desc" id="heroDesc">
-      From websites and mobile applications to AI-powered systems and custom software, we turn ambitious ideas into impactful digital solutions.
+      Built for your business. Varxo Solutions engineers tailored digital products, high-performance web systems, and intelligent software to solve real problems and accelerate growth.
     </p>
 
     <div class="hero-cta" id="heroCta">
-      <a href="#work" class="btn btn-primary">
-        Explore Our Work
+      <a href="contact.html" class="btn btn-primary">
+        Start a Project
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
-      <a href="#contact" class="btn btn-secondary">Start a Project →</a>
+      <a href="projects.html" class="btn btn-secondary">Explore Our Work &rarr;</a>
     </div>
   </div>
 
@@ -117,846 +131,577 @@
 </section>
 
 <!-- ============================================================
-     SERVICES
+     2. SERVICES SECTION (9 Services)
      ============================================================ -->
 <section id="services" class="section--lg" aria-labelledby="services-heading">
   <div class="container">
     <div class="section-intro reveal">
       <div class="section-label">What We Do</div>
-      <h2 class="t-h2" id="services-heading">Technology Without<br>Boundaries.</h2>
-      <p class="t-body text-muted" style="margin-top:16px;">We combine engineering, creativity and emerging technologies to build solutions that solve real problems.</p>
+      <h2 class="t-h2" id="services-heading">Comprehensive Technology &amp;<br>Engineering Capabilities.</h2>
+      <p class="t-body text-muted" style="margin-top:16px;">From initial architecture to full-stack deployment, we build scalable software, web apps, and AI systems tailored to your business needs.</p>
     </div>
 
     <div class="services-grid" role="list">
 
-      <!-- 01 Web Dev -->
+      <!-- 01 Website Development -->
       <div class="service-card reveal delay-1" role="listitem">
         <div class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
         </div>
         <div class="service-num">01</div>
-        <div class="service-title">Web Development</div>
-        <ul class="service-list" aria-label="Web development services">
+        <div class="service-title">Website Development</div>
+        <ul class="service-list" aria-label="Website development capabilities">
           <li>Business &amp; Corporate Websites</li>
-          <li>E-Commerce Websites</li>
-          <li>Custom Web Applications</li>
+          <li>High-Performance Portfolios</li>
+          <li>E-Commerce &amp; Payment Platforms</li>
           <li>Interactive Web Experiences</li>
         </ul>
       </div>
 
-      <!-- 02 Mobile -->
+      <!-- 02 Web App Development -->
       <div class="service-card reveal delay-2" role="listitem">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+        </div>
+        <div class="service-num">02</div>
+        <div class="service-title">Web Application Development</div>
+        <ul class="service-list" aria-label="Web application development capabilities">
+          <li>Custom SaaS Applications</li>
+          <li>Cloud-Native Web Portals</li>
+          <li>Progressive Web Apps (PWAs)</li>
+          <li>Real-Time Management Dashboards</li>
+        </ul>
+      </div>
+
+      <!-- 03 Mobile App Development -->
+      <div class="service-card reveal delay-3" role="listitem">
         <div class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="18" r="1" fill="currentColor" stroke="none"/></svg>
         </div>
-        <div class="service-num">02</div>
+        <div class="service-num">03</div>
         <div class="service-title">Mobile Application Development</div>
-        <ul class="service-list" aria-label="Mobile development services">
-          <li>Android Applications</li>
-          <li>iOS Applications</li>
-          <li>Cross-Platform Applications</li>
-          <li>Custom Personal-Use Apps</li>
+        <ul class="service-list" aria-label="Mobile app capabilities">
+          <li>Cross-Platform Mobile Apps</li>
+          <li>iOS &amp; Android Development</li>
+          <li>Offline-First Mobile Architecture</li>
+          <li>Native UI &amp; Device Integrations</li>
         </ul>
       </div>
 
-      <!-- 03 AI/ML -->
-      <div class="service-card reveal delay-3" role="listitem">
+      <!-- 04 AI & Machine Learning -->
+      <div class="service-card reveal delay-1" role="listitem">
         <div class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M16.9 16.9l2.1 2.1M4.9 19.1l2.1-2.1M16.9 7.1l2.1-2.1"/></svg>
         </div>
-        <div class="service-num">03</div>
-        <div class="service-title">Artificial Intelligence &amp; Machine Learning</div>
-        <ul class="service-list" aria-label="AI and ML services">
-          <li>AI-Powered Applications</li>
-          <li>Custom AI Models</li>
-          <li>Machine Learning Solutions</li>
-          <li>Intelligent Automation</li>
-          <li>AI Integrations &amp; Data-Driven Systems</li>
+        <div class="service-num">04</div>
+        <div class="service-title">AI &amp; Machine Learning</div>
+        <ul class="service-list" aria-label="AI and machine learning capabilities">
+          <li>Custom Machine Learning Models</li>
+          <li>LLM &amp; Generative AI Integrations</li>
+          <li>Computer Vision &amp; Image Processing</li>
+          <li>Intelligent Automation Workflows</li>
         </ul>
       </div>
 
-      <!-- 04 Custom Software -->
-      <div class="service-card reveal delay-1" role="listitem">
+      <!-- 05 Custom Software Development -->
+      <div class="service-card reveal delay-2" role="listitem">
         <div class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
         </div>
-        <div class="service-num">04</div>
+        <div class="service-num">05</div>
         <div class="service-title">Custom Software Development</div>
-        <ul class="service-list" aria-label="Custom software development services">
-          <li>Business Software &amp; Management Systems</li>
-          <li>Desktop Applications</li>
-          <li>Custom Technical Solutions</li>
-          <li>Software Integrations</li>
+        <ul class="service-list" aria-label="Custom software capabilities">
+          <li>Bespoke Business Systems</li>
+          <li>Enterprise Software Integration</li>
+          <li>Legacy System Modernization</li>
+          <li>Custom Internal Automation Tools</li>
         </ul>
       </div>
 
-      <!-- 05 UI/UX -->
-      <div class="service-card reveal delay-2" role="listitem">
+      <!-- 06 UI/UX Design -->
+      <div class="service-card reveal delay-3" role="listitem">
         <div class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1 1.2-6.9-5-4.9 6.9-1z"/></svg>
         </div>
-        <div class="service-num">05</div>
-        <div class="service-title">UI/UX &amp; Product Design</div>
-        <ul class="service-list" aria-label="UI/UX design services">
-          <li>Interface &amp; Experience Design</li>
-          <li>Prototyping</li>
-          <li>Design Systems</li>
-          <li>Responsive Interfaces</li>
+        <div class="service-num">06</div>
+        <div class="service-title">UI/UX Design</div>
+        <ul class="service-list" aria-label="UI/UX design capabilities">
+          <li>User Research &amp; Wireframing</li>
+          <li>Design Systems &amp; Component Kits</li>
+          <li>Interactive High-Fidelity Prototypes</li>
+          <li>Usability Testing &amp; Design Audits</li>
         </ul>
       </div>
 
-      <!-- 06 Backend -->
+      <!-- 07 Backend & API Development -->
+      <div class="service-card reveal delay-1" role="listitem">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+        </div>
+        <div class="service-num">07</div>
+        <div class="service-title">Backend &amp; API Development</div>
+        <ul class="service-list" aria-label="Backend capabilities">
+          <li>High-Throughput REST &amp; GraphQL APIs</li>
+          <li>Microservices &amp; Serverless Architectures</li>
+          <li>OAuth &amp; Secure Authentication Systems</li>
+          <li>Third-Party API Integrations</li>
+        </ul>
+      </div>
+
+      <!-- 08 Database Solutions -->
+      <div class="service-card reveal delay-2" role="listitem">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+        </div>
+        <div class="service-num">08</div>
+        <div class="service-title">Database Solutions</div>
+        <ul class="service-list" aria-label="Database capabilities">
+          <li>Relational &amp; NoSQL Database Design</li>
+          <li>Cloud Database Sync (Supabase, Firebase)</li>
+          <li>Schema Optimization &amp; Indexing</li>
+          <li>Data Security &amp; Automated Backups</li>
+        </ul>
+      </div>
+
+      <!-- 09 Automation Solutions -->
       <div class="service-card reveal delay-3" role="listitem">
         <div class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
         </div>
-        <div class="service-num">06</div>
-        <div class="service-title">Backend, APIs &amp; Databases</div>
-        <ul class="service-list" aria-label="Backend and database services">
-          <li>Backend Development</li>
-          <li>REST APIs</li>
-          <li>Database Design</li>
-          <li>Authentication Systems</li>
-          <li>Third-Party Integrations</li>
+        <div class="service-num">09</div>
+        <div class="service-title">Automation Solutions</div>
+        <ul class="service-list" aria-label="Automation capabilities">
+          <li>End-to-End Business Process Automation</li>
+          <li>Automated Data Extraction &amp; Pipelines</li>
+          <li>CI/CD &amp; Deployment Automation</li>
+          <li>Custom Webhook &amp; Notification Flows</li>
         </ul>
       </div>
 
-    </div><!-- /services-grid -->
+    </div>
   </div>
 </section>
 
 <!-- ============================================================
-     OUR WORK
+     2b. BEFORE & AFTER SHOWCASE — Interactive Concept-to-Creation
      ============================================================ -->
-<section id="work" class="section--lg" aria-labelledby="work-heading">
+<section id="showcase" class="vx-showcase" aria-labelledby="showcase-heading">
+  <div class="container">
+
+    <!-- Section intro -->
+    <div class="vx-showcase-intro reveal">
+      <div class="vx-showcase-label">Interactive Project Showcase</div>
+      <h2 class="vx-showcase-title" id="showcase-heading">From Concept to Creation.</h2>
+      <p class="vx-showcase-subtitle">Every great digital product starts with an idea. Explore how Varxo Solutions transforms concepts into thoughtfully designed, functional digital experiences.</p>
+    </div>
+
+    <!-- Service selector tabs -->
+    <div class="vx-tabs" id="vxTabs" role="tablist" aria-label="Service category selector">
+      <!-- Rendered by showcase.js -->
+    </div>
+
+    <!-- Comparison stage -->
+    <div class="vx-stage reveal" id="vxStage">
+
+      <!-- Comparison panels -->
+      <div class="vx-panels" id="vxPanels" role="img" aria-label="Before and after comparison slider">
+
+        <!-- AFTER panel (finished product) — sits behind -->
+        <div class="vx-panel vx-panel-after" id="vxPanelAfter">
+          <!-- Populated by showcase.js -->
+        </div>
+
+        <!-- BEFORE panel (wireframe) — clips over the top -->
+        <div class="vx-panel vx-panel-before" id="vxPanelBefore">
+          <!-- Populated by showcase.js -->
+        </div>
+
+        <!-- Labels -->
+        <span class="vx-panel-label before" aria-hidden="true">Initial Concept</span>
+        <span class="vx-panel-label after"  aria-hidden="true">Finished Experience</span>
+
+        <!-- Divider + draggable handle -->
+        <div class="vx-divider" id="vxDivider" aria-hidden="true"></div>
+        <button
+          class="vx-handle"
+          id="vxHandle"
+          aria-label="Drag to compare before and after. Use arrow keys for fine control."
+          aria-roledescription="slider"
+          aria-valuenow="50"
+          aria-valuemin="2"
+          aria-valuemax="98"
+          tabindex="0"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="8,6 2,12 8,18"/>
+            <polyline points="16,6 22,12 16,18"/>
+          </svg>
+        </button>
+      </div></div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     3. FEATURED PROJECTS SECTION (3 Cards Only)
+     ============================================================ -->
+<section id="projects" class="section--lg" aria-labelledby="projects-heading" style="background: var(--panel-darker);">
   <div class="container">
     <div class="section-intro reveal">
-      <div class="section-label">Our Work</div>
-      <h2 class="t-h2" id="work-heading">Ideas Into Reality.</h2>
-      <p class="t-body text-muted" style="margin-top:16px;">A look at the digital experiences and technology solutions we're building.</p>
+      <div class="section-label">Selected Work</div>
+      <h2 class="t-h2" id="projects-heading">Featured Engineering Projects.</h2>
+      <p class="t-body text-muted" style="margin-top:16px;">A preview of custom digital products and software systems currently under development at Varxo Solutions.</p>
     </div>
 
-    <div class="project-showcase">
+    <div class="featured-projects-grid">
 
-      <!-- Project 01 — Hotel -->
-      <article class="project-item reveal" aria-label="Project: Hotel Website">
-        <div class="project-info">
-          <div class="project-meta">
-            <span class="project-num">01</span>
-            <span class="project-category">Hospitality / Web Development</span>
-            <span class="project-status">In Progress</span>
-          </div>
-          <h3 class="project-title">Hotel Website</h3>
-          <p class="project-desc">
-            A modern digital experience for a hospitality business, designed to showcase its rooms, facilities, amenities and services through an elegant and user-friendly website.
-          </p>
-          <div class="project-actions">
-            <button class="btn btn-primary" onclick="openModal('hotel')" aria-haspopup="dialog">
-              View Details
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
+      <!-- Card 1: Restaurant Website -->
+      <div class="featured-project-card reveal delay-1" data-project-id="restaurant" tabindex="0" role="button" aria-haspopup="dialog" style="cursor: pointer;">
+        <div class="featured-project-visual">
+          <img src="assets/preview-restaurant.svg" alt="Restaurant Website &amp; Payment Integration visual preview" class="featured-project-img" loading="lazy" />
+          <span class="project-status-badge">In Progress</span>
         </div>
-        <div class="project-visual reveal-right">
-          <div class="browser-mockup" aria-label="Hotel website desktop mockup">
-            <div class="browser-bar" aria-hidden="true">
-              <div class="browser-dots">
-                <span class="browser-dot"></span>
-                <span class="browser-dot"></span>
-                <span class="browser-dot"></span>
-              </div>
-              <div class="browser-addr"></div>
-            </div>
-            <div class="browser-screen browser-screen-hotel">
-              <div class="browser-placeholder-content" aria-hidden="true">
-                <div class="browser-placeholder-nav">
-                  <div class="browser-ph-logo"></div>
-                  <div class="browser-ph-links">
-                    <div class="browser-ph-link"></div>
-                    <div class="browser-ph-link"></div>
-                    <div class="browser-ph-link"></div>
-                  </div>
-                </div>
-                <div class="browser-placeholder-hero">
-                  <div class="browser-ph-h"></div>
-                  <div class="browser-ph-h2"></div>
-                  <div class="browser-ph-h3"></div>
-                  <div class="browser-ph-btn"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 02 — Architecture -->
-      <article class="project-item reveal" aria-label="Project: Architecture Company Website">
-        <div class="project-info">
-          <div class="project-meta">
-            <span class="project-num">02</span>
-            <span class="project-category">Architecture / Web Development</span>
-            <span class="project-status">In Progress</span>
-          </div>
-          <h3 class="project-title">Architecture Company<br>Website</h3>
-          <p class="project-desc">
-            A sophisticated digital presence for an architecture company, focusing on architectural projects, visual storytelling, design expertise and an immersive portfolio experience.
-          </p>
-          <div class="project-actions">
-            <button class="btn btn-primary" onclick="openModal('arch')" aria-haspopup="dialog">
-              View Details
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-        <div class="project-visual reveal-left">
-          <div class="browser-mockup" aria-label="Architecture website desktop mockup">
-            <div class="browser-bar" aria-hidden="true">
-              <div class="browser-dots">
-                <span class="browser-dot"></span>
-                <span class="browser-dot"></span>
-                <span class="browser-dot"></span>
-              </div>
-              <div class="browser-addr"></div>
-            </div>
-            <div class="browser-screen browser-screen-arch">
-              <div class="browser-placeholder-content" aria-hidden="true">
-                <div class="browser-placeholder-nav">
-                  <div class="browser-ph-logo"></div>
-                  <div class="browser-ph-links">
-                    <div class="browser-ph-link"></div>
-                    <div class="browser-ph-link"></div>
-                    <div class="browser-ph-link"></div>
-                  </div>
-                </div>
-                <div class="browser-placeholder-hero">
-                  <div class="browser-ph-h"></div>
-                  <div class="browser-ph-h2"></div>
-                  <div class="browser-ph-h3"></div>
-                  <div class="browser-ph-btn"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 03 — Mobile App -->
-      <article class="project-item reveal" aria-label="Project: Custom Mobile Application">
-        <div class="project-info">
-          <div class="project-meta">
-            <span class="project-num">03</span>
-            <span class="project-category">Mobile Application Development</span>
-            <span class="project-status">In Progress</span>
-          </div>
-          <h3 class="project-title">Custom Mobile<br>Application</h3>
-          <p class="project-desc">
-            A customized mobile application developed around a client's personal requirements, with an emphasis on usability, functionality and a tailored user experience.
-          </p>
-          <div class="project-actions">
-            <button class="btn btn-primary" onclick="openModal('app')" aria-haspopup="dialog">
-              View Details
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-        <div class="project-visual reveal-right">
-          <div class="phone-mockup-wrap" aria-label="Mobile application mockup">
-            <!-- Phone A -->
-            <div class="phone-mockup">
-              <div class="phone-notch" aria-hidden="true"><div class="phone-notch-pill"></div></div>
-              <div class="phone-screen" aria-hidden="true">
-                <div class="ph-card">
-                  <div class="ph-card-header"></div>
-                  <div class="ph-card-line"></div>
-                  <div class="ph-card-line short"></div>
-                  <div class="ph-card-line accent"></div>
-                </div>
-                <div class="ph-card">
-                  <div class="ph-card-header"></div>
-                  <div class="ph-card-line"></div>
-                  <div class="ph-card-line short"></div>
-                </div>
-                <div class="ph-card">
-                  <div class="ph-card-header"></div>
-                  <div class="ph-card-line accent"></div>
-                </div>
-                <div class="ph-nav">
-                  <div class="ph-nav-dot active"></div>
-                  <div class="ph-nav-dot"></div>
-                  <div class="ph-nav-dot"></div>
-                  <div class="ph-nav-dot"></div>
-                </div>
-              </div>
-            </div>
-            <!-- Phone B -->
-            <div class="phone-mockup">
-              <div class="phone-notch" aria-hidden="true"><div class="phone-notch-pill"></div></div>
-              <div class="phone-screen" aria-hidden="true" style="background:linear-gradient(160deg,#0d1a0a 0%,#111 50%,#0a0d08 100%);">
-                <div class="ph-card">
-                  <div class="ph-card-header"></div>
-                  <div class="ph-card-line"></div>
-                  <div class="ph-card-line short"></div>
-                </div>
-                <div class="ph-card" style="background:rgba(139,92,246,0.08);border-color:rgba(139,92,246,0.2);">
-                  <div class="ph-card-header" style="background:rgba(139,92,246,0.3);"></div>
-                  <div class="ph-card-line accent"></div>
-                  <div class="ph-card-line short"></div>
-                </div>
-                <div class="ph-nav">
-                  <div class="ph-nav-dot"></div>
-                  <div class="ph-nav-dot active"></div>
-                  <div class="ph-nav-dot"></div>
-                  <div class="ph-nav-dot"></div>
-                </div>
-              </div>
-            </div>
-            <!-- Phone C (decorative) -->
-            <div class="phone-mockup">
-              <div class="phone-notch" aria-hidden="true"><div class="phone-notch-pill"></div></div>
-              <div class="phone-screen" aria-hidden="true" style="background:linear-gradient(160deg,#160a1a 0%,#111 50%,#0d0514 100%);">
-                <div class="ph-card">
-                  <div class="ph-card-header"></div>
-                  <div class="ph-card-line"></div>
-                </div>
-                <div class="ph-card">
-                  <div class="ph-card-header" style="background:rgba(167,139,250,0.3);"></div>
-                  <div class="ph-card-line"></div>
-                  <div class="ph-card-line short accent"></div>
-                </div>
-                <div class="ph-nav">
-                  <div class="ph-nav-dot"></div>
-                  <div class="ph-nav-dot"></div>
-                  <div class="ph-nav-dot active"></div>
-                  <div class="ph-nav-dot"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-    </div><!-- /project-showcase -->
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT DETAIL MODALS
-     ============================================================ -->
-
-<!-- Hotel Modal -->
-<div class="project-modal-overlay" id="modal-hotel" role="dialog" aria-modal="true" aria-labelledby="modal-hotel-title">
-  <div class="project-modal">
-    <div class="modal-header">
-      <div class="project-meta" style="margin-bottom:12px;">
-        <span class="project-category">Hospitality / Web Development</span>
-        <span class="project-status">In Progress</span>
-      </div>
-      <h2 class="t-h3" id="modal-hotel-title">Hotel Website</h2>
-      <button class="modal-close" onclick="closeModal('hotel')" aria-label="Close dialog">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <div class="modal-body">
-      <div class="modal-section">
-        <h4>Project Overview</h4>
-        <p>A modern digital experience for a hospitality business, designed to showcase its rooms, facilities, amenities and services through an elegant and user-friendly website.</p>
-      </div>
-      <div class="modal-section">
-        <h4>Objectives</h4>
-        <ul>
-          <li>Create an elegant, modern web presence for the hotel</li>
-          <li>Showcase rooms, facilities and amenities effectively</li>
-          <li>Provide a seamless booking inquiry experience</li>
-          <li>Optimize for performance and mobile devices</li>
-          <li>Reflect the brand identity through design</li>
-        </ul>
-      </div>
-      <div class="modal-section">
-        <h4>Design Approach</h4>
-        <p>Premium hospitality aesthetic with large visual storytelling, warm typographic pairings, and intuitive navigation. The design prioritizes imagery and direct calls to action.</p>
-      </div>
-      <div class="modal-section">
-        <h4>Technologies Used</h4>
-        <div class="tech-tags">
-          <span class="tech-tag">HTML5</span>
-          <span class="tech-tag">CSS3</span>
-          <span class="tech-tag">JavaScript</span>
+        <div class="featured-project-info">
+          <h3 class="featured-project-name">Restaurant Website &amp; Payment Integration</h3>
+          <span class="featured-project-link">
+            Explore Project Details
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
         </div>
       </div>
-      <div class="modal-section">
-        <h4>Development Status</h4>
-        <p>Currently in active development. Screenshots and live preview will be available upon completion.</p>
-      </div>
-    </div>
-  </div>
-</div>
 
-<!-- Architecture Modal -->
-<div class="project-modal-overlay" id="modal-arch" role="dialog" aria-modal="true" aria-labelledby="modal-arch-title">
-  <div class="project-modal">
-    <div class="modal-header">
-      <div class="project-meta" style="margin-bottom:12px;">
-        <span class="project-category">Architecture / Web Development</span>
-        <span class="project-status">In Progress</span>
-      </div>
-      <h2 class="t-h3" id="modal-arch-title">Architecture Company Website</h2>
-      <button class="modal-close" onclick="closeModal('arch')" aria-label="Close dialog">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <div class="modal-body">
-      <div class="modal-section">
-        <h4>Project Overview</h4>
-        <p>A sophisticated digital presence for an architecture company, focusing on architectural projects, visual storytelling, design expertise and an immersive portfolio experience.</p>
-      </div>
-      <div class="modal-section">
-        <h4>Objectives</h4>
-        <ul>
-          <li>Build an immersive architectural portfolio website</li>
-          <li>Showcase completed and ongoing projects effectively</li>
-          <li>Communicate the firm's design philosophy and expertise</li>
-          <li>Deliver an elegant, minimal visual aesthetic</li>
-          <li>Create intuitive project browsing and filtering</li>
-        </ul>
-      </div>
-      <div class="modal-section">
-        <h4>Design Approach</h4>
-        <p>Minimal and typographic-led design with generous white space, full-bleed imagery, and a confident layout that lets the architecture speak for itself.</p>
-      </div>
-      <div class="modal-section">
-        <h4>Technologies Used</h4>
-        <div class="tech-tags">
-          <span class="tech-tag">HTML5</span>
-          <span class="tech-tag">CSS3</span>
-          <span class="tech-tag">JavaScript</span>
+      <!-- Card 2: Architecture Website -->
+      <div class="featured-project-card reveal delay-2" data-project-id="architecture" tabindex="0" role="button" aria-haspopup="dialog" style="cursor: pointer;">
+        <div class="featured-project-visual">
+          <img src="assets/preview-architecture.svg" alt="Architecture Website &amp; Custom Dashboard visual preview" class="featured-project-img" loading="lazy" />
+          <span class="project-status-badge">In Progress</span>
+        </div>
+        <div class="featured-project-info">
+          <h3 class="featured-project-name">Architecture Website &amp; Custom Dashboard</h3>
+          <span class="featured-project-link">
+            Explore Project Details
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
         </div>
       </div>
-      <div class="modal-section">
-        <h4>Development Status</h4>
-        <p>Currently in active development. Screenshots and live preview will be available upon completion.</p>
-      </div>
-    </div>
-  </div>
-</div>
 
-<!-- Mobile App Modal -->
-<div class="project-modal-overlay" id="modal-app" role="dialog" aria-modal="true" aria-labelledby="modal-app-title">
-  <div class="project-modal">
-    <div class="modal-header">
-      <div class="project-meta" style="margin-bottom:12px;">
-        <span class="project-category">Mobile Application Development</span>
-        <span class="project-status">In Progress</span>
+      <!-- Card 3: Custom Mobile App -->
+      <div class="featured-project-card reveal delay-3" data-project-id="mobile" tabindex="0" role="button" aria-haspopup="dialog" style="cursor: pointer;">
+        <div class="featured-project-visual">
+          <img src="assets/preview-mobile.svg" alt="Custom Mobile Application visual preview" class="featured-project-img" loading="lazy" />
+          <span class="project-status-badge">In Progress</span>
+        </div>
+        <div class="featured-project-info">
+          <h3 class="featured-project-name">Custom Mobile Application</h3>
+          <span class="featured-project-link">
+            Explore Project Details
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </div>
       </div>
-      <h2 class="t-h3" id="modal-app-title">Custom Mobile Application</h2>
-      <button class="modal-close" onclick="closeModal('app')" aria-label="Close dialog">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <div class="modal-body">
-      <div class="modal-section">
-        <h4>Project Overview</h4>
-        <p>A customized mobile application developed around a client's personal requirements, with an emphasis on usability, functionality and a tailored user experience.</p>
-      </div>
-      <div class="modal-section">
-        <h4>Objectives</h4>
-        <ul>
-          <li>Deliver a fully tailored mobile application experience</li>
-          <li>Prioritize intuitive UX and smooth interactions</li>
-          <li>Implement the client's specific functional requirements</li>
-          <li>Build for reliability and performance on target devices</li>
-          <li>Design a clean, modern application interface</li>
-        </ul>
-      </div>
-      <div class="modal-section">
-        <h4>Design Approach</h4>
-        <p>User-centred design process, beginning with requirements mapping and wireframing through to high-fidelity prototyping and development. Dark theme with clear information hierarchy.</p>
-      </div>
-      <div class="modal-section">
-        <h4>Development Status</h4>
-        <p>Currently in active development. App screenshots and further details will be added as the project progresses.</p>
-      </div>
-    </div>
-  </div>
-</div>
 
-<!-- ============================================================
-     TECHNOLOGIES
-     ============================================================ -->
-<section id="technologies" class="section" aria-labelledby="tech-heading">
-  <div class="container">
-    <div class="section-intro reveal">
-      <div class="section-label">Tech Stack</div>
-      <h2 class="t-h2" id="tech-heading">Powered By Technology.</h2>
-      <p class="t-body text-muted" style="margin-top:16px;">We work with a broad range of technologies to deliver the right solution for every project.</p>
     </div>
 
-    <div class="tech-categories" id="techCategoriesContainer">
-      <div class="tech-category-row reveal delay-1">
-        <div class="tech-cat-label">Programming Languages</div>
-        <div class="tech-badges">
-          <span class="tech-badge">Python</span>
-          <span class="tech-badge">JavaScript</span>
-          <span class="tech-badge">TypeScript</span>
-          <span class="tech-badge">Kotlin</span>
-          <span class="tech-badge">Swift</span>
-          <span class="tech-badge">Java</span>
-          <span class="tech-badge">C#</span>
-          <span class="tech-badge">Dart</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-2">
-        <div class="tech-cat-label">Frontend Development</div>
-        <div class="tech-badges">
-          <span class="tech-badge">React</span>
-          <span class="tech-badge">Next.js</span>
-          <span class="tech-badge">Vue.js</span>
-          <span class="tech-badge">HTML5</span>
-          <span class="tech-badge">CSS3</span>
-          <span class="tech-badge">Tailwind CSS</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-3">
-        <div class="tech-cat-label">Backend Development</div>
-        <div class="tech-badges">
-          <span class="tech-badge">Node.js</span>
-          <span class="tech-badge">Express</span>
-          <span class="tech-badge">Django</span>
-          <span class="tech-badge">FastAPI</span>
-          <span class="tech-badge">Flask</span>
-          <span class="tech-badge">Spring Boot</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-1">
-        <div class="tech-cat-label">Mobile Development</div>
-        <div class="tech-badges">
-          <span class="tech-badge">Android (Kotlin)</span>
-          <span class="tech-badge">iOS (Swift)</span>
-          <span class="tech-badge">Flutter</span>
-          <span class="tech-badge">React Native</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-2">
-        <div class="tech-cat-label">AI &amp; Machine Learning</div>
-        <div class="tech-badges">
-          <span class="tech-badge">TensorFlow</span>
-          <span class="tech-badge">PyTorch</span>
-          <span class="tech-badge">scikit-learn</span>
-          <span class="tech-badge">OpenAI API</span>
-          <span class="tech-badge">Hugging Face</span>
-          <span class="tech-badge">LangChain</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-3">
-        <div class="tech-cat-label">Databases</div>
-        <div class="tech-badges">
-          <span class="tech-badge">PostgreSQL</span>
-          <span class="tech-badge">MySQL</span>
-          <span class="tech-badge">MongoDB</span>
-          <span class="tech-badge">SQLite</span>
-          <span class="tech-badge">Firebase</span>
-          <span class="tech-badge">Redis</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-1">
-        <div class="tech-cat-label">Cloud &amp; Deployment</div>
-        <div class="tech-badges">
-          <span class="tech-badge">AWS</span>
-          <span class="tech-badge">Google Cloud</span>
-          <span class="tech-badge">Azure</span>
-          <span class="tech-badge">Vercel</span>
-          <span class="tech-badge">Docker</span>
-        </div>
-      </div>
-
-      <div class="tech-category-row reveal delay-2">
-        <div class="tech-cat-label">Development Tools</div>
-        <div class="tech-badges">
-          <span class="tech-badge">Git</span>
-          <span class="tech-badge">GitHub</span>
-          <span class="tech-badge">VS Code</span>
-          <span class="tech-badge">Figma</span>
-          <span class="tech-badge">Postman</span>
-        </div>
-      </div>
+    <div class="text-center reveal" style="margin-top: 48px;">
+      <a href="projects.html" class="btn btn-secondary">
+        View All Projects &rarr;
+      </a>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     ABOUT
+     4. ABOUT VARXO SOLUTIONS (Homepage Overview)
      ============================================================ -->
-<section id="about" class="section--lg" aria-labelledby="about-heading">
+<section id="about" class="section--lg" aria-labelledby="about-heading" style="background: var(--panel-darker);">
   <div class="container">
     <div class="about-layout">
-
-      <div>
-        <div class="section-label reveal">Who We Are</div>
-        <h2 class="t-h2 reveal delay-1" id="about-heading">We Turn Ideas<br>Into Technology.</h2>
-        <p class="t-body text-muted reveal delay-2" style="margin-top:20px;margin-bottom:40px;">
-          At Varxo Solution, we believe technology should make ideas possible. We bring together software engineering, modern design and emerging technologies to develop digital products that solve problems and create meaningful experiences.
+      <div class="reveal">
+        <div class="section-label">Who We Are</div>
+        <h2 class="t-h2" id="about-heading">Engineering Digital Excellence for Forward-Thinking Businesses.</h2>
+        <p class="t-body text-muted" style="margin-top:20px; line-height: 1.7;">
+          Varxo Solutions is a modern technology studio founded by engineers passionate about building high-performance web applications, custom software, and intelligent AI models. We combine technical rigor, user-focused design, and transparent agile execution to deliver reliable digital products.
+        </p>
+        <p class="t-body text-muted" style="margin-top:16px; line-height: 1.7;">
+          Whether partnering with startups to build MVPs from scratch or collaborating with established businesses to modernize existing workflows, we engineer software that delivers measurable value.
         </p>
 
-        <div class="about-values reveal delay-3">
-          <div class="value-item">
-            <div class="value-item-title">Innovation</div>
-            <div class="value-item-desc">We stay at the forefront of technology to build forward-thinking solutions.</div>
-          </div>
-          <div class="value-item">
-            <div class="value-item-title">Quality</div>
-            <div class="value-item-desc">We build with precision, care and a commitment to engineering excellence.</div>
-          </div>
-          <div class="value-item">
-            <div class="value-item-title">User Focus</div>
-            <div class="value-item-desc">Every decision is guided by the needs and experience of real users.</div>
-          </div>
-          <div class="value-item">
-            <div class="value-item-title">Adaptability</div>
-            <div class="value-item-desc">We continuously evolve our skills to meet new challenges and technologies.</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="about-pillars reveal-right">
-        <div class="about-pillar">
-          <div class="about-pillar-label">What We Do</div>
-          <h4>Full-Spectrum Digital Development</h4>
-          <p>From concept to deployment, we build complete digital products — websites, applications, AI systems and custom software — tailored to each client's unique requirements.</p>
-        </div>
-        <div class="about-pillar">
-          <div class="about-pillar-label">How We Think</div>
-          <h4>Engineering Meets Creativity</h4>
-          <p>We approach every project with both technical rigour and creative vision. Good products require both strong engineering foundations and thoughtful, user-centred design.</p>
-        </div>
-        <div class="about-pillar">
-          <div class="about-pillar-label">What We Build</div>
-          <h4>Products That Solve Real Problems</h4>
-          <p>We focus on building practical, impactful technology. Our work prioritises real-world usability, long-term maintainability and measurable results for the people who use our products.</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROCESS
-     ============================================================ -->
-<section id="process" class="section--lg" aria-labelledby="process-heading">
-  <div class="container">
-    <div class="section-intro center reveal">
-      <div class="section-label" style="justify-content:center;">How We Work</div>
-      <h2 class="t-h2" id="process-heading">From Concept To Creation.</h2>
-      <p class="t-body text-muted" style="margin-top:16px;max-width:520px;margin-left:auto;margin-right:auto;">Our development process is designed to bring clarity, quality and momentum to every project.</p>
-    </div>
-
-    <div class="timeline" role="list">
-
-      <div class="timeline-step reveal delay-1" role="listitem">
-        <div class="step-num" aria-hidden="true">01</div>
-        <div class="step-title">Discover</div>
-        <div class="step-desc">We start by understanding your idea, your goals and your requirements in depth. Clear discovery prevents costly mistakes later.</div>
-      </div>
-
-      <div class="timeline-step reveal delay-2" role="listitem">
-        <div class="step-num" aria-hidden="true">02</div>
-        <div class="step-title">Plan</div>
-        <div class="step-desc">We define the architecture, features, timeline and technical approach before a single line of code is written.</div>
-      </div>
-
-      <div class="timeline-step reveal delay-3" role="listitem">
-        <div class="step-num" aria-hidden="true">03</div>
-        <div class="step-title">Design</div>
-        <div class="step-desc">We create the interface and user experience — from wireframes to high-fidelity designs that reflect your brand and work for your users.</div>
-      </div>
-
-      <div class="timeline-step reveal delay-4" role="listitem">
-        <div class="step-num" aria-hidden="true">04</div>
-        <div class="step-title">Develop</div>
-        <div class="step-desc">We build the actual product with clean, maintainable code, following best practices and keeping you informed throughout.</div>
-      </div>
-
-      <div class="timeline-step reveal delay-5" role="listitem">
-        <div class="step-num" aria-hidden="true">05</div>
-        <div class="step-title">Test</div>
-        <div class="step-desc">We validate functionality, performance and quality across devices and environments before anything reaches production.</div>
-      </div>
-
-      <div class="timeline-step reveal delay-6" role="listitem">
-        <div class="step-num" aria-hidden="true">06</div>
-        <div class="step-title">Deliver</div>
-        <div class="step-desc">We deploy, hand over and support the finished solution. The end of development is the beginning of your product's life.</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     CONTACT
-     ============================================================ -->
-<section id="contact" class="section--lg" aria-labelledby="contact-heading">
-  <div class="container">
-    <div class="contact-layout">
-
-      <div class="contact-info reveal-left">
-        <div class="section-label">Contact Us</div>
-        <h2 class="t-h2" id="contact-heading">Have An Idea?<br>Let's Build It.</h2>
-        <p class="t-body text-muted" style="margin-top:16px;">Whether you're planning a website, an application, an AI solution or something entirely different, let's discuss what we can create together.</p>
-
-        <div class="contact-channels" style="margin-top:40px;">
-          <div class="contact-channel">
-            <div class="contact-channel-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div>
-              <div class="contact-channel-label">Email</div>
-              <div class="contact-channel-value"><a href="mailto:varxosolutions@gmail.com" style="color:inherit;text-decoration:none;">varxosolutions@gmail.com</a></div>
-              <div class="contact-channel-note">Send us an email anytime</div>
-            </div>
-          </div>
-          <div class="contact-channel">
-            <div class="contact-channel-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </div>
-            <div>
-              <div class="contact-channel-label">Instagram</div>
-              <div class="contact-channel-value"><a href="https://www.instagram.com/varxosolutions/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">@varxosolutions</a></div>
-              <div class="contact-channel-note">Follow us on Instagram</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="contact-form reveal-right" role="form" aria-label="Project inquiry form">
-        <form id="contactForm" name="contact" method="POST" action="/" data-netlify="true" data-netlify-honeypot="bot-field" novalidate>
-          <!-- Netlify Forms Hidden Inputs -->
-          <input type="hidden" name="form-name" value="contact" />
-          <p style="display:none;" aria-hidden="true">
-            <label>Don’t fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
-          </p>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="f-name">Full Name *</label>
-              <input class="form-input" type="text" id="f-name" name="name" placeholder="Your full name" autocomplete="name" required />
-              <span class="form-error-msg" id="err-name">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="f-email">Email Address *</label>
-              <input class="form-input" type="email" id="f-email" name="email" placeholder="you@email.com" autocomplete="email" required />
-              <span class="form-error-msg" id="err-email">Please enter a valid email address.</span>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="f-company">Company Name <span class="optional">(optional)</span></label>
-            <input class="form-input" type="text" id="f-company" name="company" placeholder="Your company name (if applicable)" autocomplete="organization" />
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="f-service">Service Required *</label>
-            <select class="form-select" id="f-service" name="service" required>
-              <option value="">Select a service...</option>
-              <option value="Web Development">Web Development</option>
-              <option value="Mobile Application Development">Mobile Application Development</option>
-              <option value="AI &amp; Machine Learning">AI &amp; Machine Learning</option>
-              <option value="Custom Software">Custom Software</option>
-              <option value="UI/UX Design">UI/UX Design</option>
-              <option value="Backend &amp; Database Development">Backend &amp; Database Development</option>
-              <option value="Other">Other</option>
-            </select>
-            <span class="form-error-msg" id="err-service">Please select a service.</span>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="f-message">Project Description *</label>
-            <textarea class="form-textarea" id="f-message" name="message" placeholder="Tell us about your project — what you're building, your goals, your timeline..." required></textarea>
-            <span class="form-error-msg" id="err-message">Please describe your project.</span>
-          </div>
-
-          <div class="form-submit">
-            <button type="submit" class="btn btn-primary" id="btnSubmit">
-              <span id="btnSubmitText">Send Message</span>
-              <svg id="btnSubmitIcon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-
-          <div class="form-success" id="formSuccess" role="alert">
-            ✓ Thank you! Your message has been sent successfully. We will get back to you shortly.
-          </div>
-          <div class="form-alert-error" id="formError" role="alert">
-            ✕ Submission failed. If testing locally, note that Netlify Forms only receives submissions once deployed on Netlify. You can also reach us directly at varxosolutions@gmail.com.
-          </div>
-        </form>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-<footer id="footer" role="contentinfo">
-  <div class="container">
-    <div class="footer-inner">
-
-      <div class="footer-brand">
-        <a href="#hero" class="nav-logo" aria-label="Varxo Solution — Back to top">VARXO <span>SOLUTION</span></a>
-        <p>Building technology for what's next.</p>
-        <div class="footer-socials">
-          <a href="https://www.instagram.com/varxosolutions/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <div style="margin-top: 36px;">
+          <a href="about.html" class="btn btn-secondary">
+            Learn More About Us &rarr;
           </a>
         </div>
       </div>
 
-      <div class="footer-col">
-        <h5>Navigation</h5>
-        <ul class="footer-links">
-          <li><a href="#hero"         class="footer-link">Home</a></li>
-          <li><a href="#services"     class="footer-link">Services</a></li>
-          <li><a href="#work"         class="footer-link">Our Work</a></li>
-          <li><a href="#technologies" class="footer-link">Technologies</a></li>
-          <li><a href="#about"        class="footer-link">About</a></li>
-          <li><a href="#contact"      class="footer-link">Contact</a></li>
-        </ul>
+      <div class="about-pillars reveal delay-1">
+        <div class="about-pillar">
+          <div class="about-pillar-label">Engineering Rigor</div>
+          <h4>High-Performance Architecture</h4>
+          <p>Clean code, modular structure, and robust security foundations built to scale effortlessly as your business grows.</p>
+        </div>
+
+        <div class="about-pillar">
+          <div class="about-pillar-label">User Experience</div>
+          <h4>Design Aligned with Purpose</h4>
+          <p>Intuitive interfaces, frictionless user journeys, and thoughtful visual aesthetics that engage and retain users.</p>
+        </div>
+
+        <div class="about-pillar">
+          <div class="about-pillar-label">Agile Collaboration</div>
+          <h4>Direct Founder Partnership</h4>
+          <p>Work directly with engineers who understand the architecture. No bureaucratic layers, transparent sprint milestones, and continuous communication.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. FOUNDING TEAM PREVIEW (3 Co-Founders in Exact Order)
+     ============================================================ -->
+<section id="team" class="section--lg" aria-labelledby="team-heading">
+  <div class="container">
+    <div class="section-intro reveal">
+      <div class="section-label">Leadership &amp; Engineering</div>
+      <h2 class="t-h2" id="team-heading">The Founding Team.</h2>
+      <p class="t-body text-muted" style="margin-top:16px;">Varxo Solutions was founded by engineers committed to technical rigor, innovation, and direct client collaboration.</p>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- 1. Varshith -->
+      <div class="founder-card reveal delay-1">
+        <div class="founder-photo-wrap">
+          <img src="assets/founder-varshith.jpg" alt="Varshith — Co-Founder" class="founder-img" data-fallback="assets/avatar-varshith.svg" loading="lazy" />
+        </div>
+        <h3 class="founder-name">Varshith</h3>
+        <div class="founder-role">Co-Founder</div>
+        <blockquote class="founder-note">
+          &ldquo;I believe great things begin with curiosity, bold ideas, and the courage to turn those ideas into reality. Through Varxo Solutions, I aim to build meaningful technology that solves real problems and creates lasting value.&rdquo;
+        </blockquote>
+        <a href="https://www.linkedin.com/in/karrivarshithreddy/" target="_blank" rel="noopener noreferrer" class="founder-linkedin" aria-label="Varshith LinkedIn Profile">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          Connect on LinkedIn
+        </a>
       </div>
 
-      <div class="footer-col">
-        <h5>Services</h5>
-        <ul class="footer-links">
-          <li><a href="#services" class="footer-link">Web Development</a></li>
-          <li><a href="#services" class="footer-link">Mobile Applications</a></li>
-          <li><a href="#services" class="footer-link">AI &amp; Machine Learning</a></li>
-          <li><a href="#services" class="footer-link">Custom Software</a></li>
-          <li><a href="#services" class="footer-link">UI/UX Design</a></li>
-          <li><a href="#services" class="footer-link">Backend &amp; APIs</a></li>
-        </ul>
+      <!-- 2. Varun -->
+      <div class="founder-card reveal delay-2">
+        <div class="founder-photo-wrap">
+          <img src="assets/founder-varun.jpg" alt="Varun — Co-Founder" class="founder-img" data-fallback="assets/avatar-varun.svg" loading="lazy" />
+        </div>
+        <h3 class="founder-name">Varun</h3>
+        <div class="founder-role">Co-Founder</div>
+        <blockquote class="founder-note">
+          &ldquo;I enjoy being part of the journey where ideas evolve into real products. For me, Varxo Solutions represents collaboration, continuous learning, and the opportunity to build something meaningful together.&rdquo;
+        </blockquote>
+        <a href="https://www.linkedin.com/in/varun-sai-shanmukh-gadilli-147370389/" target="_blank" rel="noopener noreferrer" class="founder-linkedin" aria-label="Varun LinkedIn Profile">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          Connect on LinkedIn
+        </a>
+      </div>
+
+      <!-- 3. Revanth -->
+      <div class="founder-card reveal delay-3">
+        <div class="founder-photo-wrap">
+          <img src="assets/founder-revanth.jpg" alt="Revanth — Co-Founder" class="founder-img" data-fallback="assets/avatar-revanth.svg" loading="lazy" />
+        </div>
+        <h3 class="founder-name">Revanth</h3>
+        <div class="founder-role">Co-Founder</div>
+        <blockquote class="founder-note">
+          &ldquo;I believe teamwork, commitment, and fresh perspectives are the foundation of great ideas. Being part of Varxo Solutions gives me the opportunity to contribute, grow, and help turn ambitious ideas into reality.&rdquo;
+        </blockquote>
+        <a href="https://www.linkedin.com/in/revanth-achanta-8665281ba/" target="_blank" rel="noopener noreferrer" class="founder-linkedin" aria-label="Revanth LinkedIn Profile">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          Connect on LinkedIn
+        </a>
       </div>
 
     </div>
 
+    <div class="text-center reveal" style="margin-top: 48px;">
+      <a href="team.html" class="btn btn-secondary">
+        Meet the Entire Team &rarr;
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. HOW WE WORK (6-Step Timeline Process)
+     ============================================================ -->
+<section id="process" class="section--lg" aria-labelledby="process-heading" style="background: var(--panel-darker);">
+  <div class="container">
+    <div class="section-intro reveal">
+      <div class="section-label">Our Process</div>
+      <h2 class="t-h2" id="process-heading">From Discovery to Delivery.</h2>
+      <p class="t-body text-muted" style="margin-top:16px;">A transparent, iterative engineering methodology designed for predictable, high-quality results.</p>
+    </div>
+
+    <div class="timeline" role="list">
+
+      <!-- Step 1 -->
+      <div class="timeline-step reveal delay-1" role="listitem">
+        <div class="step-num">01</div>
+        <div class="step-title">Discover</div>
+        <p class="step-desc">Understanding business objectives, user needs, technical scope, and project constraints through structured discovery.</p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="timeline-step reveal delay-2" role="listitem">
+        <div class="step-num">02</div>
+        <div class="step-title">Plan</div>
+        <p class="step-desc">Defining system architecture, tech stack selection, milestone roadmaps, risk assessments, and delivery schedules.</p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="timeline-step reveal delay-3" role="listitem">
+        <div class="step-num">03</div>
+        <div class="step-title">Design</div>
+        <p class="step-desc">Crafting intuitive wireframes, responsive UI components, user flows, and interactive design systems aligned with your brand.</p>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="timeline-step reveal delay-1" role="listitem">
+        <div class="step-num">04</div>
+        <div class="step-title">Develop</div>
+        <p class="step-desc">Writing clean, modular, and maintainable code with continuous integration and weekly sprint demonstrations.</p>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="timeline-step reveal delay-2" role="listitem">
+        <div class="step-num">05</div>
+        <div class="step-title">Test</div>
+        <p class="step-desc">Conducting automated testing, manual QA, cross-browser validation, performance optimization, and security audits.</p>
+      </div>
+
+      <!-- Step 6 -->
+      <div class="timeline-step reveal delay-3" role="listitem">
+        <div class="step-num">06</div>
+        <div class="step-title">Deliver</div>
+        <p class="step-desc">Executing seamless deployment, client handover, documentation, and providing 30-day post-launch support.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. CONTACT CTA BANNER / AFFILIATES
+     ============================================================ -->
+<section class="section--sm" aria-label="Start a Project Call to Action">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div class="section-label" style="justify-content: center; margin-bottom: 12px;">Get In Touch</div>
+      <h2 class="t-h2">Have a Project in Mind?<br>Let's Build Something Exceptional.</h2>
+      <p class="t-body">Whether you need a custom web application, a mobile product, or an AI-powered system, our founding team is ready to collaborate with you.</p>
+      <div>
+        <a href="contact.html" class="btn btn-primary">
+          Start Your Project
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     10. FOOTER (Consistent Across All Pages)
+     ============================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="footer-container">
+    <div class="footer-grid">
+
+      <!-- Col 1: Brand (Wider) -->
+      <div class="footer-col footer-col-brand">
+        <a href="index.html" class="nav-logo footer-logo" aria-label="Varxo Solutions — Home">
+          <img src="assets/logo-icon.jpg" alt="Varxo Solutions Logo" class="nav-logo-icon">
+          VARXO <span>SOLUTIONS</span>
+        </a>
+        <p class="footer-brand-desc">
+          Custom software, web applications, and AI-powered solutions built for modern businesses.
+        </p>
+        <div class="footer-email-wrap">
+          <a href="mailto:varxosolutions@gmail.com" class="footer-email-link">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            varxosolutions@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Navigation -->
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Navigation</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+          <li><a href="projects.html" class="footer-link">Projects</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
+          <li><a href="team.html" class="footer-link">Founding Team</a></li>
+          <li><a href="faqs.html" class="footer-link">FAQs</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Capabilities -->
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Capabilities</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="services.html#capabilities" class="footer-link">Website Development</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Web Applications</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Mobile Apps</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">AI &amp; Machine Learning</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Custom Software</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Database Solutions</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Connect & Legal -->
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Connect &amp; Legal</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="https://www.instagram.com/varxosolutions/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
+          <li><a href="privacy-policy.html" class="footer-link">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html" class="footer-link">Terms of Service</a></li>
+        </ul>
+        <div class="footer-location">
+          <span>India &bull; Remote Globally</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Divider & Bottom Bar -->
     <div class="footer-bottom">
-      <p class="footer-copy">© 2026 Varxo Solution. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2026 Varxo Solutions. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html" class="footer-bottom-link">Privacy</a>
+        <a href="terms-of-service.html" class="footer-bottom-link">Terms</a>
+        <a href="#top" class="footer-bottom-link" aria-label="Back to top">&uarr; Top</a>
+      </div>
     </div>
   </div>
 </footer>
 
-<!-- Back to top -->
-<button id="back-to-top" aria-label="Back to top" title="Back to top">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
-</button>
+<!-- Project Details Modal Popup -->
+<div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+  <div class="project-modal-dialog">
+    <button type="button" class="project-modal-close" id="projectModalClose" aria-label="Close dialog">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <div class="project-modal-content" id="projectModalContent">
+      <!-- Content populated by js/main.js -->
+    </div>
+  </div>
+</div>
 
-<!-- Scripts — load projects first (openModal/closeModal), then main -->
-<script src="js/projects.js"></script>
+<!-- Back to top button -->
+<a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+</a>
+
 <script src="js/main.js"></script>
-
+<script src="js/showcase.js"></script>
 </body>
 </html>

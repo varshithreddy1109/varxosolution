@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgRest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18120c" />
+      <stop offset="50%" stop-color="#120e18" />
+      <stop offset="100%" stop-color="#0a0810" />
+    </linearGradient>
+    <linearGradient id="accentRest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgRest)" />
+  <!-- Browser top bar -->
+  <rect width="800" height="42" fill="#141419" />
+  <circle cx="24" cy="21" r="5" fill="#ef4444" />
+  <circle cx="40" cy="21" r="5" fill="#f59e0b" />
+  <circle cx="56" cy="21" r="5" fill="#10b981" />
+  <rect x="80" y="10" width="320" height="22" rx="4" fill="#1f1f28" />
+  <text x="96" y="25" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#71717a">restaurant-platform.local/checkout</text>
+  
+  <!-- Interface mockup -->
+  <rect x="48" y="72" width="220" height="28" rx="4" fill="#ffffff" opacity="0.1" />
+  <rect x="48" y="116" width="360" height="14" rx="3" fill="#ffffff" opacity="0.06" />
+  <rect x="48" y="138" width="280" height="12" rx="3" fill="#ffffff" opacity="0.04" />
+  
+  <!-- Menu grid & Payment Card -->
+  <rect x="48" y="180" width="210" height="260" rx="12" fill="#181822" stroke="#272736" stroke-width="1" />
+  <rect x="68" y="200" width="170" height="110" rx="8" fill="#222230" />
+  <rect x="68" y="326" width="120" height="14" rx="3" fill="#ffffff" opacity="0.1" />
+  <rect x="68" y="352" width="60" height="16" rx="3" fill="url(#accentRest)" opacity="0.8" />
+
+  <rect x="282" y="180" width="210" height="260" rx="12" fill="#181822" stroke="#272736" stroke-width="1" />
+  <rect x="302" y="200" width="170" height="110" rx="8" fill="#222230" />
+  <rect x="302" y="326" width="130" height="14" rx="3" fill="#ffffff" opacity="0.1" />
+  <rect x="302" y="352" width="60" height="16" rx="3" fill="url(#accentRest)" opacity="0.8" />
+
+  <!-- Checkout / Payment Panel -->
+  <rect x="520" y="90" width="232" height="350" rx="14" fill="#161524" stroke="#8b5cf6" stroke-width="1.2" stroke-opacity="0.4" />
+  <rect x="544" y="116" width="120" height="16" rx="3" fill="#a78bfa" opacity="0.9" />
+  <rect x="544" y="148" width="184" height="42" rx="8" fill="#222036" />
+  <text x="560" y="173" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#ffffff">Direct Payment Gateway</text>
+  <rect x="544" y="206" width="184" height="1" fill="#2a2842" />
+  <rect x="544" y="224" width="80" height="10" rx="2" fill="#71717a" />
+  <rect x="544" y="244" width="184" height="34" rx="6" fill="#1c1a2e" stroke="#373455" stroke-width="1" />
+  <rect x="544" y="296" width="184" height="38" rx="999" fill="#8b5cf6" />
+  <text x="636" y="320" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Authorize &amp; Pay</text>
+</svg>

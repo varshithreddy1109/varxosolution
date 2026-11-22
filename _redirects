@@ -1,0 +1,13 @@
+# Clean URLs for Netlify
+/services         /services.html         200
+/projects         /projects.html         200
+/about            /about.html            200
+/team             /team.html             200
+/contact          /contact.html          200
+/faqs             /faqs.html             200
+/privacy-policy   /privacy-policy.html   200
+/terms-of-service /terms-of-service.html 200
+
+# Custom 404 Page
+/*                /404.html              404
+

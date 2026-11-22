@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#060911" />
+    </linearGradient>
+    <linearGradient id="accentArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgArch)" />
+  <!-- Browser top bar -->
+  <rect width="800" height="42" fill="#0f172a" />
+  <circle cx="24" cy="21" r="5" fill="#ef4444" />
+  <circle cx="40" cy="21" r="5" fill="#f59e0b" />
+  <circle cx="56" cy="21" r="5" fill="#10b981" />
+  <rect x="80" y="10" width="340" height="22" rx="4" fill="#1e293b" />
+  <text x="96" y="25" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94a3b8">architecture-studio.local/dashboard</text>
+  
+  <!-- Dashboard Sidebar -->
+  <rect x="0" y="42" width="180" height="458" fill="#0b1120" stroke="#1e293b" stroke-width="1" />
+  <rect x="24" y="66" width="90" height="14" rx="3" fill="#38bdf8" opacity="0.9" />
+  <rect x="24" y="108" width="132" height="28" rx="6" fill="#1e293b" />
+  <rect x="24" y="148" width="132" height="28" rx="6" fill="transparent" />
+  <rect x="24" y="188" width="132" height="28" rx="6" fill="transparent" />
+  
+  <!-- Main content: Architecture showcase & Supabase stats -->
+  <rect x="212" y="70" width="220" height="22" rx="4" fill="#ffffff" opacity="0.15" />
+  <rect x="212" y="104" width="320" height="12" rx="3" fill="#ffffff" opacity="0.06" />
+
+  <!-- Architecture visual card -->
+  <rect x="212" y="140" width="340" height="310" rx="12" fill="#131c31" stroke="#233354" stroke-width="1" />
+  <rect x="228" y="156" width="308" height="170" rx="8" fill="#1e293b" />
+  <!-- Minimal geometric blueprint lines -->
+  <line x1="250" y1="300" x2="350" y2="180" stroke="#38bdf8" stroke-width="2" opacity="0.7" />
+  <line x1="350" y1="180" x2="480" y2="300" stroke="#818cf8" stroke-width="2" opacity="0.7" />
+  <line x1="250" y1="300" x2="480" y2="300" stroke="#94a3b8" stroke-width="1.5" opacity="0.5" />
+  
+  <rect x="228" y="348" width="160" height="14" rx="3" fill="#ffffff" opacity="0.2" />
+  <rect x="228" y="374" width="100" height="10" rx="2" fill="#94a3b8" opacity="0.4" />
+
+  <!-- Supabase realtime metrics widget -->
+  <rect x="576" y="140" width="192" height="145" rx="12" fill="#10192e" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.3" />
+  <text x="596" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#38bdf8">SUPABASE DATABASE</text>
+  <text x="596" y="202" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#ffffff">Live Sync</text>
+  <circle cx="736" cy="196" r="4" fill="#10b981" />
+  <rect x="596" y="222" width="152" height="6" rx="3" fill="#1e293b" />
+  <rect x="596" y="222" width="118" height="6" rx="3" fill="#38bdf8" />
+
+  <rect x="576" y="305" width="192" height="145" rx="12" fill="#10192e" stroke="#233354" stroke-width="1" />
+  <text x="596" y="337" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#a78bfa">CMS DASHBOARD</text>
+  <text x="596" y="367" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#ffffff">Verified</text>
+</svg>

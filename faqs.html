@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Frequently Asked Questions — Varxo Solutions</title>
+<meta name="description" content="Find answers to common questions about Varxo Solutions' services, engineering process, intellectual property ownership, pricing, and 30-day post-launch support." />
+<link rel="canonical" href="https://varxosolution.netlify.app/faqs" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Varxo Solutions" />
+<meta property="og:url" content="https://varxosolution.netlify.app/faqs" />
+<meta property="og:title" content="Frequently Asked Questions — Varxo Solutions" />
+<meta property="og:description" content="Find answers to common questions about Varxo Solutions' services, engineering process, intellectual property ownership, pricing, and 30-day post-launch support." />
+<meta property="og:image" content="https://varxosolution.netlify.app/assets/social-preview.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://varxosolution.netlify.app/faqs" />
+<meta name="twitter:title" content="Frequently Asked Questions — Varxo Solutions" />
+<meta name="twitter:description" content="Find answers to common questions about Varxo Solutions' services, engineering process, intellectual property ownership, pricing, and 30-day post-launch support." />
+<meta name="twitter:image" content="https://varxosolution.netlify.app/assets/social-preview.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/jpeg" href="assets/logo-icon.jpg" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header id="navbar" role="banner">
+  <nav class="container nav-inner" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" id="navLogo" aria-label="Varxo Solutions — Home">
+      <img src="assets/logo-icon.jpg" alt="Varxo Solutions Logo" class="nav-logo-icon">
+      VARXO <span>SOLUTIONS</span>
+    </a>
+
+    <ul class="nav-links" role="list" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="team.html" class="nav-link">Team</a></li>
+      <li><a href="faqs.html" class="nav-link active" aria-current="page">FAQs</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-cta" id="navCta">
+      <a href="contact.html" class="btn-nav">
+        Start a Project
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block;vertical-align:middle;margin-left:4px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <ul class="mobile-menu-links" role="list">
+    <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+    <li><a href="services.html" class="mobile-menu-link">Services</a></li>
+    <li><a href="projects.html" class="mobile-menu-link">Projects</a></li>
+    <li><a href="about.html" class="mobile-menu-link">About</a></li>
+    <li><a href="team.html" class="mobile-menu-link">Team</a></li>
+    <li><a href="faqs.html" class="mobile-menu-link active" aria-current="page">FAQs</a></li>
+    <li><a href="contact.html" class="mobile-menu-link">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-footer">
+    <a href="contact.html" class="btn btn-primary">Start a Project &rarr;</a>
+  </div>
+</div>
+
+<!-- ============================================================
+     PAGE HERO
+     ============================================================ -->
+<section class="page-hero" aria-label="FAQs Hero">
+  <div class="container page-hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot" aria-hidden="true"></span>
+      Knowledge Base &amp; FAQ
+    </div>
+    <h1 class="page-hero-title">Frequently Asked Questions.</h1>
+    <p class="page-hero-desc">
+      Everything you need to know about partnering with Varxo Solutions, our engineering standards, pricing, timelines, and post-launch support.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     SEARCH & CATEGORY FILTERS
+     ============================================================ -->
+<section class="section--sm" style="padding-bottom: 0;" aria-label="FAQ Filters">
+  <div class="container">
+    <div class="faq-search-wrap">
+      <input
+        type="text"
+        id="faqSearch"
+        class="faq-search-input"
+        placeholder="Search questions or keywords (e.g. support, pricing, AI, mobile)..."
+        aria-label="Search FAQs"
+      />
+    </div>
+
+    <div class="faq-filter-tabs" role="tablist" aria-label="FAQ Categories">
+      <button type="button" class="faq-filter-btn active" data-filter="all" role="tab" aria-selected="true">All Questions</button>
+      <button type="button" class="faq-filter-btn" data-filter="services" role="tab" aria-selected="false">Services</button>
+      <button type="button" class="faq-filter-btn" data-filter="process" role="tab" aria-selected="false">Process</button>
+      <button type="button" class="faq-filter-btn" data-filter="technical" role="tab" aria-selected="false">Technical &amp; IP</button>
+      <button type="button" class="faq-filter-btn" data-filter="pricing" role="tab" aria-selected="false">Pricing &amp; Timelines</button>
+      <button type="button" class="faq-filter-btn" data-filter="support" role="tab" aria-selected="false">Support &amp; Security</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQS ACCORDION LIST (12 Questions in 5 Categories)
+     ============================================================ -->
+<section class="section--lg" aria-label="FAQ Content">
+  <div class="container" style="max-width: 920px;">
+
+    <div class="faq-accordion faq-accordion-dedicated">
+
+      <!-- CATEGORY 1: Services & Capabilities -->
+      <div class="faq-category-block" data-category="services">
+        <h3 class="faq-cat-heading">Services &amp; Capabilities</h3>
+
+        <!-- Q1 -->
+        <div class="faq-item" data-category="services">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>What services does Varxo Solutions provide?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Varxo Solutions provides end-to-end technology solutions, including custom website development, scalable web applications, cross-platform mobile apps, artificial intelligence and machine learning integration, custom software systems, UI/UX design, backend/API development, database solutions, and business automation workflows.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="faq-item" data-category="services">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Can you build both web and mobile applications?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Yes. We develop full-stack responsive web applications as well as cross-platform mobile applications for iOS and Android. Our architecture shares backend APIs and data models across platforms, ensuring consistent business logic and synchronized user data.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="faq-item" data-category="services">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Do you develop custom AI models or integrate existing AI APIs?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We do both based on your specific requirements. We integrate leading large language models and APIs (such as OpenAI, Anthropic, Gemini, and Hugging Face) into workflows, and also build, fine-tune, and deploy custom machine learning algorithms using PyTorch, TensorFlow, and Scikit-learn for proprietary use cases.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORY 2: Working Process & Engagement -->
+      <div class="faq-category-block" data-category="process">
+        <h3 class="faq-cat-heading">Working Process &amp; Engagement</h3>
+
+        <!-- Q4 -->
+        <div class="faq-item" data-category="process">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>How does a typical project engagement begin?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We begin with a structured discovery call to clarify your business goals, target audience, technical scope, and project constraints. Following this discussion, our team prepares an architectural roadmap and milestone-based proposal before commencing design and engineering sprints.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="faq-item" data-category="process">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>How do you handle project management and communication?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We work in agile, one- to two-week sprints. You communicate directly with our founding engineers through scheduled video calls, dedicated communication channels, and milestone demonstrations, ensuring total visibility into progress without bureaucratic friction.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="faq-item" data-category="process">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Can we hire you for ongoing development or single project milestones?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We support both models. Many clients engage us for fixed-scope product builds (such as launching an MVP, developing a website, or creating a mobile application), and continue with ongoing engineering retainers for continuous feature updates, scaling, and optimizations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORY 3: Technical Standards & Ownership -->
+      <div class="faq-category-block" data-category="technical">
+        <h3 class="faq-cat-heading">Technical Standards &amp; Intellectual Property</h3>
+
+        <!-- Q7 -->
+        <div class="faq-item" data-category="technical">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Who owns the intellectual property and code for the project?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>You do. Upon full completion of the project and milestone settlement, you own 100% of the custom source code, design assets, database schemas, and intellectual property. We do not retain proprietary lock-in on your custom software.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="faq-item" data-category="technical">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Which technologies and programming languages do you specialize in?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Our core capabilities span Python, JavaScript, TypeScript, C++, Java, and Go on the language side; modern frontend frameworks like React, Next.js, and Vue; mobile frameworks including Flutter and React Native; cloud backend services including Node.js, Express, Django, FastAPI, PostgreSQL, Supabase, Redis, AWS, and Docker.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORY 4: Pricing & Timelines -->
+      <div class="faq-category-block" data-category="pricing">
+        <h3 class="faq-cat-heading">Pricing &amp; Timelines</h3>
+
+        <!-- Q9 -->
+        <div class="faq-item" data-category="pricing">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>How do you estimate project costs and pricing?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We provide transparent, milestone-based quotes based on architectural complexity, third-party integrations, design requirements, and delivery timelines. Each estimate includes detailed line items so you understand exactly what you are paying for with zero surprise fees.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="faq-item" data-category="pricing">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>What is the typical turnaround time for a project?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Timelines depend on project complexity. High-performance corporate websites are typically delivered in 2 to 4 weeks. Custom web applications, mobile platforms, and AI integrations generally take between 4 to 12 weeks. We establish clear delivery milestones during initial planning.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORY 5: Support & Security -->
+      <div class="faq-category-block" data-category="support">
+        <h3 class="faq-cat-heading">Support &amp; Security</h3>
+
+        <!-- Q11 -->
+        <div class="faq-item" data-category="support">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>What kind of post-launch support is included?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Every project delivered by Varxo Solutions includes 30 days of complimentary post-launch support and bug fixing to ensure smooth operation in production. Following the 30-day window, clients can transition to an ongoing maintenance retainer for regular updates, security monitoring, and feature expansions.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q12 -->
+        <div class="faq-item" data-category="support">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>How do you ensure application security and data privacy?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Security is integrated into our architecture from the start. We follow industry best practices including HTTPS/TLS encryption, secure API token storage, input validation, role-based access controls, and sanitized database queries. We also execute mutual non-disclosure agreements before reviewing proprietary project details.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No results message -->
+    <div id="faqNoResults" style="display: none; text-align: center; padding: 60px 20px; color: var(--text-muted);">
+      <p style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text-secondary);">No questions match your search.</p>
+      <p style="font-size: 0.9rem;">Try searching for a different keyword or contact our founding team directly.</p>
+      <div style="margin-top: 24px;">
+        <a href="contact.html" class="btn btn-secondary">Contact Our Team &rarr;</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA BANNER
+     ============================================================ -->
+<section class="section--sm" aria-label="Still Have Questions CTA">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div class="section-label" style="justify-content: center; margin-bottom: 12px;">Have Another Question?</div>
+      <h2 class="t-h2">Still Have Questions?<br>Reach Out to Our Founders Directly.</h2>
+      <p class="t-body">We are always happy to discuss technical feasibility, provide architectural recommendations, and talk through your project needs.</p>
+      <div>
+        <a href="contact.html" class="btn btn-primary">
+          Ask Us Anything
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REDESIGNED 4-COLUMN FOOTER
+     ============================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="footer-container">
+    <div class="footer-grid">
+
+      <!-- Col 1: Brand (Wider) -->
+      <div class="footer-col footer-col-brand">
+        <a href="index.html" class="nav-logo footer-logo" aria-label="Varxo Solutions — Home">
+          <img src="assets/logo-icon.jpg" alt="Varxo Solutions Logo" class="nav-logo-icon">
+          VARXO <span>SOLUTIONS</span>
+        </a>
+        <p class="footer-brand-desc">
+          Custom software, web applications, and AI-powered solutions built for modern businesses.
+        </p>
+        <div class="footer-email-wrap">
+          <a href="mailto:varxosolutions@gmail.com" class="footer-email-link">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            varxosolutions@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Navigation -->
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Navigation</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+          <li><a href="projects.html" class="footer-link">Projects</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
+          <li><a href="team.html" class="footer-link">Founding Team</a></li>
+          <li><a href="faqs.html" class="footer-link">FAQs</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Capabilities -->
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Capabilities</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="services.html#capabilities" class="footer-link">Website Development</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Web Applications</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Mobile Apps</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">AI &amp; Machine Learning</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Custom Software</a></li>
+          <li><a href="services.html#capabilities" class="footer-link">Database Solutions</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Connect & Legal -->
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Connect &amp; Legal</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="https://www.instagram.com/varxosolutions/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
+          <li><a href="privacy-policy.html" class="footer-link">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html" class="footer-link">Terms of Service</a></li>
+        </ul>
+        <div class="footer-location">
+          <span>India &bull; Remote Globally</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Divider & Bottom Bar -->
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Varxo Solutions. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html" class="footer-bottom-link">Privacy</a>
+        <a href="terms-of-service.html" class="footer-bottom-link">Terms</a>
+        <a href="#top" class="footer-bottom-link" aria-label="Back to top">&uarr; Top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top button -->
+<a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
