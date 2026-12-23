@@ -295,7 +295,7 @@ Global design tokens are organized at the top of `css/style.css`:
 - **Sitemap:** [https://www.varxo.in/sitemap.xml](https://www.varxo.in/sitemap.xml)
 - **Robots.txt:** [https://www.varxo.in/robots.txt](https://www.varxo.in/robots.txt)
 - **Official Instagram:** [@varxosolutions](https://www.instagram.com/varxosolutions/)
-- **Contact Email:** [varxosolutions@gmail.com](mailto:varxosolutions@gmail.com)
+- **Contact Email:** [contact@varxo.in](mailto:contact@varxo.in)
 
 ---
 
