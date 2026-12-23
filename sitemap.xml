@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://varxosolution.netlify.app/</loc>
+    <loc>https://www.varxo.in/</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/services</loc>
+    <loc>https://www.varxo.in/services</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/projects</loc>
+    <loc>https://www.varxo.in/projects</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/about</loc>
+    <loc>https://www.varxo.in/about</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/team</loc>
+    <loc>https://www.varxo.in/team</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/contact</loc>
+    <loc>https://www.varxo.in/contact</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/faqs</loc>
+    <loc>https://www.varxo.in/faqs</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/privacy-policy</loc>
+    <loc>https://www.varxo.in/privacy-policy</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://varxosolution.netlify.app/terms-of-service</loc>
+    <loc>https://www.varxo.in/terms-of-service</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

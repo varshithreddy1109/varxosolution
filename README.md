@@ -291,9 +291,9 @@ Global design tokens are organized at the top of `css/style.css`:
 ## 🔗 Links
 
 - **GitHub Repository:** [https://github.com/varshithreddy1109/varxosolution](https://github.com/varshithreddy1109/varxosolution)
-- **Live Website:** [https://varxosolution.netlify.app/](https://varxosolution.netlify.app/)
-- **Sitemap:** [https://varxosolution.netlify.app/sitemap.xml](https://varxosolution.netlify.app/sitemap.xml)
-- **Robots.txt:** [https://varxosolution.netlify.app/robots.txt](https://varxosolution.netlify.app/robots.txt)
+- **Live Website:** [https://www.varxo.in/](https://www.varxo.in/)
+- **Sitemap:** [https://www.varxo.in/sitemap.xml](https://www.varxo.in/sitemap.xml)
+- **Robots.txt:** [https://www.varxo.in/robots.txt](https://www.varxo.in/robots.txt)
 - **Official Instagram:** [@varxosolutions](https://www.instagram.com/varxosolutions/)
 - **Contact Email:** [varxosolutions@gmail.com](mailto:varxosolutions@gmail.com)
 
