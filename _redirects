@@ -1,3 +1,6 @@
+# Redirect old Netlify domain to primary domain
+https://varxosolution.netlify.app/* https://www.varxo.in/:splat 301!
+
 # Clean URLs for Netlify
 /services         /services.html         200
 /projects         /projects.html         200
